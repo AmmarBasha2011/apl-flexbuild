@@ -1,20 +1,20 @@
 {
-  "name": "flexbuild",
-  "package": "flexbuild",
-  "version": "1.0.0",
-  "title": "مكتبة flexbuild — مكتبة flexbuild للغة APL للغة APL",
-  "description": "مكتبة flexbuild للغة APL. كلمات عربية للغة APL تلف حزمة flexbuild.",
-  "entry": "flexbuild_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flexbuild"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flexbuild"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flexbuild"
+ "name": "flexbuild",
+ "package": "flexbuild",
+ "version": "1.0.0",
+ "title": "مكتبة flexbuild للغة APL",
+ "description": "مكتبة flexbuild للغة APL. كلمات عربية للغة APL تلف حزمة flexbuild.",
+ "entry": "flexbuild_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flexbuild"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flexbuild"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flexbuild"
 }
