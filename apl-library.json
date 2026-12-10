@@ -3,7 +3,7 @@
  "package": "flexbuild",
  "version": "1.0.0",
  "title": "مكتبة flexbuild للغة APL",
- "description": "مكتبة flexbuild للغة APL. كلمات عربية للغة APL تلف حزمة flexbuild.",
+ "description": "خلفية بناء بسيطة للمشاريع الكبيرة بأسماء عربية: توليد البيانات الوصفية ونقاط الدخول.",
  "entry": "flexbuild_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
